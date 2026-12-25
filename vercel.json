@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/:page(cv|now|uses|projects)", "destination": "/index.html" }
+    { "source": "/:page(cv|about|projects|now|uses)", "destination": "/index.html" }
   ]
 }

@@ -11,18 +11,18 @@ watchEffect(() => {
 </script>
 
 <template>
-  <header v-if="route.path !== '/'" class="site-header">
+  <header class="site-header">
     <RouterLink to="/">{{ author }}</RouterLink>
     <nav aria-label="Main">
-      <RouterLink to="/projects">Projects</RouterLink>
-      <RouterLink to="/cv">CV</RouterLink>
+      <RouterLink to="/about">About</RouterLink>
+      <RouterLink to="/projects">Project</RouterLink>
       <RouterLink to="/now">Now</RouterLink>
       <RouterLink to="/uses">Uses</RouterLink>
     </nav>
   </header>
   <main>
     <h1 :class="{ 'visually-hidden': route.name === 'CV' }">
-      {{ route.matched.length ? route.name || author : 'Page not found' }}
+      {{ route.name ?? (route.path === '/' ? 'Loading…' : 'Page not found') }}
     </h1>
     <RouterView />
   </main>

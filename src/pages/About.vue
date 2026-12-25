@@ -24,7 +24,7 @@ import ProjectList from '../components/ProjectList.vue'
   <section>
     <h2>More</h2>
     <nav aria-label="More">
-      <RouterLink to="/cv">CV</RouterLink>
+      <RouterLink to="/">CV</RouterLink>
       <RouterLink to="/now">Now</RouterLink>
       <RouterLink to="/uses">Uses</RouterLink>
     </nav>
