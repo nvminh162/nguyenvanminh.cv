@@ -5,7 +5,7 @@
 body {
   max-width: 36rem;
   margin: 0 auto;
-  padding: 1rem 1.25rem clamp(3rem, 10vw, 6rem);
+  padding: 1rem 1.25rem;
   background: #fcfcfc;
   color: #171717;
   font: 1.0625rem/1.7 'Geist Variable', Arial, sans-serif;
@@ -96,17 +96,17 @@ nav {
 }
 
 footer {
-  margin-top: 6rem;
+  margin-top: 2.5rem;
   border-top: 1px solid #e5e5e5;
-  padding-top: 1.5rem;
+  padding-top: 1rem;
+  text-align: center;
   color: #717171;
   font-size: 0.875rem;
-  line-height: 1.6;
+  line-height: 1.2;
 }
 
 @media (max-width: 40rem) {
-  main > section,
-  footer {
+  main > section {
     margin-top: 3rem;
   }
 }
