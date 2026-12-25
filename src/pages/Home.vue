@@ -16,7 +16,7 @@ import ProjectList from '../components/ProjectList.vue'
 
   <p>
     I expect to graduate in March 2027. You can reach me at
-    <a href="mailto:nvminh162@gmail.com">nvminh162@gmail.com</a>.
+    <a href="mailto:hi@nvminh162.id.vn">hi@nvminh162.id.vn</a>.
   </p>
 
   <ProjectList />

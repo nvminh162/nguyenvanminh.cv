@@ -10,7 +10,7 @@ import ProjectList from '../components/ProjectList.vue'
   </p>
   <nav aria-label="CV and contact">
     <a href="/NguyenVanMinh_FullStack_CV.pdf" download>Download CV (PDF)</a>
-    <a href="mailto:nvminh162@gmail.com">nvminh162@gmail.com</a>
+    <a href="mailto:hi@nvminh162.id.vn">hi@nvminh162.id.vn</a>
     <a href="https://github.com/nvminh162">GitHub</a>
   </nav>
 
