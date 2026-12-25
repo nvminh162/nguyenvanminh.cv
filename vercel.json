@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/:page(cv|now|uses|projects)", "destination": "/index.html" }
+  ]
+}

@@ -41,7 +41,7 @@ a:focus-visible {
   margin-bottom: 1.5rem;
 }
 
-section {
+main > section {
   margin-top: 4rem;
 }
 
@@ -67,7 +67,7 @@ header a,
   font-size: 0.875rem;
 }
 
-section > :first-child {
+main > section > :first-child {
   margin-bottom: 0.75rem;
 }
 
@@ -87,7 +87,7 @@ footer {
 }
 
 @media (max-width: 40rem) {
-  section,
+  main > section,
   footer {
     margin-top: 3rem;
   }
