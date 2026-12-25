@@ -4,6 +4,7 @@ import VuePdfEmbed, { GlobalWorkerOptions } from 'vue-pdf-embed/dist/index.essen
 import 'vue-pdf-embed/dist/styles/annotationLayer.css'
 import 'vue-pdf-embed/dist/styles/textLayer.css'
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
+import { cvUrl } from '@/cv'
 
 GlobalWorkerOptions.workerSrc = workerUrl
 
@@ -61,7 +62,7 @@ onUnmounted(() => observer.disconnect())
       role="link"
       aria-label="Open original CV (PDF)"
       tabindex="0"
-      :source="source"
+      :source="cvUrl"
       :width="pageWidth"
       text-layer
       annotation-layer
