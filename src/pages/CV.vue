@@ -15,6 +15,12 @@ const pageWidth = computed(() => Math.floor(width.value * zoom.value / 100))
 const pages = ref(0)
 const failed = ref(false)
 
+function openPdf(event: MouseEvent | KeyboardEvent) {
+  if (event.target instanceof Element && event.target.closest('a')) return
+  if (event.type === 'click' && window.getSelection()?.isCollapsed === false) return
+  window.location.assign(source)
+}
+
 const observer = new ResizeObserver(([entry]) => {
   if (entry) width.value = entry.contentRect.width
 })
@@ -46,16 +52,21 @@ onUnmounted(() => observer.disconnect())
     </a>
   </div>
 
-  <div ref="viewer" class="viewer" role="region" aria-label="CV preview" tabindex="0">
+  <div ref="viewer" class="viewer" role="region" aria-label="CV preview">
     <p v-if="failed" role="alert">
       Couldn’t load the preview. <a :href="source">Open the PDF</a>
     </p>
     <VuePdfEmbed
       v-else-if="pageWidth"
+      role="link"
+      aria-label="Open original CV (PDF)"
+      tabindex="0"
       :source="source"
       :width="pageWidth"
       text-layer
       annotation-layer
+      @click="openPdf"
+      @keydown.enter.self="openPdf"
       @loaded="pages = $event.numPages"
       @loading-failed="failed = true"
       @rendering-failed="failed = true"
@@ -152,6 +163,11 @@ svg {
   width: max-content;
   margin: auto;
   gap: 1.2rem;
+  cursor: pointer;
+}
+
+:deep(.textLayer span) {
+  cursor: pointer;
 }
 
 :deep(.vue-pdf-embed__page) {
