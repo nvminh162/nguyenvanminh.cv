@@ -5,11 +5,23 @@
 body {
   max-width: 36rem;
   margin: 0 auto;
-  padding: 1rem 1.25rem;
+  padding-inline: 1.25rem;
   background: #fcfcfc;
   color: #171717;
   font: 1.0625rem/1.7 'Geist Variable', Arial, sans-serif;
   text-wrap: pretty;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 100dvh;
+  padding-block: 1rem;
+}
+
+main {
+  flex-grow: 1;
 }
 
 h1 {
