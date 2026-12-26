@@ -26,6 +26,15 @@
       <li>Claude Code, Codex, Antigravity and Grok</li>
     </ul>
   </section>
+
+  <section>
+    <h2>Development</h2>
+    <ul>
+      <li>Git, GitHub, GitHub CLI and GitLab</li>
+      <li>Docker Desktop</li>
+      <li>Java, TypeScript, JavaScript, Python and Solidity</li>
+    </ul>
+  </section>
 </template>
 
 <style scoped>
