@@ -3,7 +3,6 @@ export const projects = [
     name: 'HomeSpace',
     summary: 'AI and Blockchain-Integrated Property Rental Platform',
     platform: 'Web & mobile',
-    period: 'August – December 2026',
     repo: 'https://github.com/orgs/homespace-platform/repositories',
     website: 'https://www.homespace.id.vn/',
     paper: 'https://ssrc.fit.iuh.edu.vn/conf/article/view/556',
@@ -38,7 +37,6 @@ export const projects = [
     name: 'Chatly',
     summary: 'Real-Time Messaging and Social Networking',
     platform: 'Web & mobile',
-    period: 'March – June 2026',
     repo: 'https://github.com/nvminh162/chatly-social-platform',
     paragraphs: [
       'Chatly combines private and group conversations with a social feed, stories and short videos. I used STOMP over WebSocket to deliver messages, typing indicators, read receipts and feed updates to the web and mobile apps.',

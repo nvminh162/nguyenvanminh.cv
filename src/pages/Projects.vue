@@ -4,7 +4,7 @@ import { projects } from '../projects'
 
 <template>
   <section v-for="project in projects" :key="project.repo">
-    <h2>{{ project.name }}<template v-if="project.period"> · {{ project.period }}</template></h2>
+    <h2>{{ project.name }}</h2>
     <p v-for="paragraph in project.paragraphs" :key="paragraph">{{ paragraph }}</p>
     <nav :aria-label="project.name">
       <a v-if="project.website" :href="project.website">Website</a>
