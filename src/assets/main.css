@@ -31,8 +31,26 @@ main {
   flex-grow: 1;
 }
 
-.home {
-  padding-top: clamp(2rem, 8vh, 5rem);
+body:has(.home) {
+  max-width: 59em;
+  font-size: medium;
+  line-height: 1.5;
+}
+
+.home :is(h1, h2) {
+  margin-bottom: 1rem;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid light-dark(#dce1e8, #333);
+  font-size: 1.5em;
+  line-height: 1.25;
+}
+
+.home h2 {
+  margin-top: 1.5em;
+}
+
+.home p {
+  margin-bottom: 1em;
 }
 
 .home nav {

@@ -1,17 +1,25 @@
 <template>
-  <p>I’m a full-stack developer based in Ho Chi Minh City, Vietnam.</p>
-
   <p>
-    I study software engineering at the Industrial University of Ho Chi Minh City. I build web and
-    mobile apps with Spring Boot, React and React Native. For
-    <a href="https://www.homespace.id.vn/">HomeSpace</a>, I built tools that help renters find a
-    home, book a viewing and sign a lease online. On
-    <a href="https://github.com/nvminh162/chatly-social-platform">Chatly</a>, I worked on real-time
-    messaging and account security across devices.
+    Delusional developer-founder.<br />
+    I build fullstack apps using Java Spring Boot, Node.js, NestJS, React, and Next.js.<br />
+    I enjoy crafting fast, scalable systems with clean code and a bit of chaos.<br />
+    Lover of cloud tech, backend logic, and the occasional frontend polish.<br />
+    Exploring new stacks, optimizing old ones.<br />
+    Shipping projects faster than my coffee gets cold.
   </p>
 
   <p>
-    I expect to graduate in March 2027. You can reach me at
-    <a href="mailto:nvminh162@gmail.com">nvminh162@gmail.com</a>.
+    Currently chasing bugs, dreams, and dopamine hits from passing test cases.<br />
+    Sometimes I tweet, sometimes I deploy at 2am.
   </p>
+
+  <h2>Fun fact</h2>
+  <p>
+    If I’m not coding, I’m probably daydreaming about new projects or figuring out why the last
+    one didn't go as planned. The path to perfection is paved with failed deploys and successful
+    recovery. Also, I believe every great project starts with a bit of chaos—and a lot of caffeine.
+    Let’s embrace the madness and create something amazing!
+  </p>
+
+  <p>Always open to collaborating on exciting projects and contributing to open-source!</p>
 </template>
