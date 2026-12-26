@@ -36,6 +36,7 @@ main {
 }
 
 body:has(.home) {
+  max-width: 42rem;
   padding-inline: 1.5rem;
 }
 

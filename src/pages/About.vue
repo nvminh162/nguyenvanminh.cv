@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { projects } from '../projects'
 import SiteNav from '../SiteNav.vue'
 </script>
 
@@ -32,38 +33,13 @@ import SiteNav from '../SiteNav.vue'
   <section>
     <header>
       <h2>Projects</h2>
-      <a href="https://nvminh162.id.vn/#projects">All projects</a>
+      <RouterLink to="/projects">All projects</RouterLink>
     </header>
     <ul>
-      <li>
-        <a href="https://www.homespace.id.vn/">HomeSpace</a>
-        <span>Rental search and digital leases</span>
-        <small>Web &amp; mobile</small>
-      </li>
-      <li>
-        <a href="https://github.com/nvminh162/chatly-social-platform">Chatly</a>
-        <span>Real-time messaging and social feeds</span>
-        <small>Web &amp; mobile</small>
-      </li>
-      <li>
-        <a href="https://github.com/nvminh162/aurora-hotel-management-system">Aurora</a>
-        <span>Hotel management system</span>
-        <small>Web</small>
-      </li>
-      <li>
-        <a href="https://gitlab.com/software-architecture264301">Nexatech</a>
-        <span>E-commerce platform</span>
-        <small>Web</small>
-      </li>
-      <li>
-        <a href="https://github.com/nvminh162/zolara-chat-platform">Zolara</a>
-        <span>Cross-platform chat app</span>
-        <small>Mobile</small>
-      </li>
-      <li>
-        <a href="https://github.com/NguyenNguyen0/HuongBien2">Huong Bien</a>
-        <span>Restaurant management with JavaFX</span>
-        <small>Desktop</small>
+      <li v-for="project in projects" :key="project.repo">
+        <a :href="project.repo">{{ project.name }}</a>
+        <span>{{ project.summary }}</span>
+        <small>{{ project.platform }}</small>
       </li>
     </ul>
   </section>
@@ -77,16 +53,17 @@ import SiteNav from '../SiteNav.vue'
 <style scoped>
 ul {
   display: grid;
-  gap: 0.5em;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.5em 1rem;
   margin: 0;
   padding: 0;
 }
 
 li {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
   align-items: baseline;
-  column-gap: 1rem;
 }
 
 li span {
@@ -94,17 +71,15 @@ li span {
 }
 
 small {
+  justify-self: end;
   font-size: 0.875rem;
   color: light-dark(#717171, #898989);
 }
 
-@media (width < 40rem) {
+@media (width < 45rem) {
   ul {
-    gap: 0.75rem;
-  }
-
-  li {
     grid-template-columns: 1fr auto;
+    gap: 0.75rem;
   }
 
   li span {
