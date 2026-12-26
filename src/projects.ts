@@ -2,7 +2,7 @@ export const projects = [
   {
     name: 'HomeSpace',
     summary: 'AI and Blockchain-Integrated Property Rental Platform',
-    platform: 'Web & mobile',
+    platform: 'Web · Mobile · Backend',
     repo: 'https://github.com/orgs/homespace-platform/repositories',
     website: 'https://www.homespace.id.vn/',
     paper: 'https://ssrc.fit.iuh.edu.vn/conf/article/view/556',
@@ -26,7 +26,7 @@ export const projects = [
   {
     name: 'Aurora',
     summary: 'Hotel Booking and Management System',
-    platform: 'Web',
+    platform: 'Web · Backend',
     repo: 'https://github.com/nvminh162/aurora-hotel-management-system',
     paragraphs: [
       'Aurora lets guests search for rooms by hotel branch, room type and travel dates. Staff can manage reservations, book extra services for a stay and track payments.',
@@ -36,7 +36,7 @@ export const projects = [
   {
     name: 'Chatly',
     summary: 'Real-Time Messaging and Social Networking',
-    platform: 'Web & mobile',
+    platform: 'Web · Mobile · Backend',
     repo: 'https://github.com/nvminh162/chatly-social-platform',
     paragraphs: [
       'Chatly combines private and group conversations with a social feed, stories and short videos. I used STOMP over WebSocket to deliver messages, typing indicators, read receipts and feed updates to the web and mobile apps.',
@@ -46,7 +46,7 @@ export const projects = [
   {
     name: 'NexaTech',
     summary: 'Microservices-Based E-Commerce Platform',
-    platform: 'Web',
+    platform: 'Web · Backend',
     repo: 'https://gitlab.com/software-architecture264301',
     paragraphs: [
       'NexaTech has a Next.js storefront for shoppers and a separate React app for administrators. Shoppers can browse the catalog, add products to a cart and check out.',
@@ -56,7 +56,7 @@ export const projects = [
   {
     name: 'Zolara',
     summary: 'Cross-Platform Chat and Group Messaging',
-    platform: 'Mobile',
+    platform: 'Mobile · Backend',
     repo: 'https://github.com/nvminh162/zolara-chat-platform',
     paragraphs: [
       'Zolara is a chat app built with React Native and Expo. People can start a private conversation, create a group and share photos, documents and voice messages.',
@@ -66,7 +66,7 @@ export const projects = [
   {
     name: 'ShopeeFood',
     summary: 'Mobile Food Ordering App',
-    platform: 'Mobile',
+    platform: 'Mobile · Backend',
     repo: 'https://github.com/nvminh162/shopeefood-app',
     paragraphs: [
       'This React Native project recreates the ordering flow of ShopeeFood. Customers can search for a restaurant, browse its menu, choose options for a dish and review their order before placing it.',
@@ -86,7 +86,7 @@ export const projects = [
   {
     name: 'Huong Bien 2',
     summary: 'Client-Server Restaurant Management System',
-    platform: 'Desktop',
+    platform: 'Desktop · Server',
     repo: 'https://github.com/NguyenNguyen0/HuongBien2',
     paragraphs: [
       'The second version separates the JavaFX desktop client from the server so they can run on different machines. Staff still use the client to manage tables, take orders and print invoices.',

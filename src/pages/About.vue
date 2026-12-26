@@ -76,6 +76,13 @@ small {
   color: light-dark(#717171, #898989);
 }
 
+@media (45rem <= width < 49rem) {
+  ul {
+    column-gap: 0.625rem;
+    font-size: 1rem;
+  }
+}
+
 @media (width < 45rem) {
   ul {
     grid-template-columns: 1fr auto;
