@@ -1,24 +1,44 @@
 <template>
-  <p>I work in Java, TypeScript, JavaScript, Python and SQL.</p>
-  <p>
-    <strong>Web and mobile.</strong> I use React and Next.js for the web and React Native for
-    mobile apps. I’ve used Zustand and Redux Toolkit for state, TanStack Query for fetching data
-    and Tailwind CSS for styling.
-  </p>
-  <p>
-    <strong>Backend.</strong> I build APIs with Spring Boot, Spring MVC, Spring Security and
-    Spring Data JPA. For real-time messaging on Chatly, I used STOMP over WebSocket.
-  </p>
-  <p>
-    <strong>Data.</strong> I’ve worked with PostgreSQL, MySQL, MariaDB, MongoDB and Redis.
-    On HomeSpace, I used pgvector for document retrieval and scikit-learn to estimate rent.
-  </p>
-  <p>
-    <strong>Deployment.</strong> I use Git, GitHub and GitLab for version control. I use GitHub
-    Actions to build Docker images and deploy services to AWS EC2.
-  </p>
-  <p>
-    <strong>Coding assistants.</strong> I’ve used Orca, Claude Code, OpenAI Codex and Google
-    Antigravity.
-  </p>
+  <p>The laptop and tools I use to build web and mobile apps.</p>
+
+  <section>
+    <h2>Hardware</h2>
+    <ul>
+      <li>Acer Nitro AN515-43 running Windows</li>
+      <li>AMD Ryzen 5 3550H, 16 GB of RAM and two 256 GB SSDs</li>
+      <li>Radeon RX 560X (4 GB) and integrated Radeon Vega 8 graphics</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Editors and terminal</h2>
+    <ul>
+      <li>Visual Studio Code, IntelliJ IDEA, Cursor, Antigravity and Orca</li>
+      <li>herdr for managing AI coding subagents in the terminal</li>
+      <li>Oh My Posh for my shell prompt</li>
+      <li>Default fonts and themes in my editors</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>AI</h2>
+    <ul>
+      <li>Claude Code, Codex, Antigravity and Grok</li>
+    </ul>
+  </section>
 </template>
+
+<style scoped>
+ul {
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+li + li {
+  margin-top: 0.5em;
+}
+
+li::marker {
+  color: light-dark(#717171, #898989);
+}
+</style>
