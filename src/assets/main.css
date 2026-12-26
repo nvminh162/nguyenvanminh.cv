@@ -1,6 +1,5 @@
 :root {
   color-scheme: light dark;
-  font-size: clamp(100%, 2.5vw, 125%);
 }
 
 @media print {
@@ -10,9 +9,9 @@
 }
 
 body {
-  max-width: 36rem;
+  max-width: 46rem;
   margin: 0 auto;
-  padding-inline: 1.25rem;
+  padding-inline: 1.5rem;
   background: light-dark(#fcfcfc, #0e0e0e);
   color: light-dark(#171717, #e8e8e8);
   font: 1.0625rem/1.7 'Geist Variable', Arial, sans-serif;
@@ -31,21 +30,12 @@ main {
   flex-grow: 1;
 }
 
-:root:has(.home) {
-  font-size: 100%;
-}
-
-body:has(.home) {
-  max-width: 46rem;
-  padding-inline: 1.5rem;
-}
-
 #app:has(.home) {
   padding-top: 6rem;
 }
 
 @media (width < 40rem) {
-  .home {
+  main {
     font-size: 1rem;
   }
 
@@ -114,8 +104,14 @@ header a {
 .site-header {
   flex-wrap: wrap;
   gap: 1rem;
-  line-height: 1.2;
-  margin-bottom: 2.5rem;
+  line-height: 1rem;
+  margin-bottom: 4rem;
+}
+
+@media (width < 40rem) {
+  .site-header {
+    margin-bottom: 2.5rem;
+  }
 }
 
 .site-header nav {
