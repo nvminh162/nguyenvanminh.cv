@@ -1,6 +1,6 @@
 {
   "rewrites": [
     { "source": "/NguyenVanMinh_FullStack_CV.pdf", "destination": "/api/cv" },
-    { "source": "/:page(cv|about|projects|now|uses)", "destination": "/index.html" }
+    { "source": "/:page(cv|about|projects|now|uses|contact)", "destination": "/index.html" }
   ]
 }

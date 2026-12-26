@@ -31,6 +31,14 @@ main {
   flex-grow: 1;
 }
 
+.home {
+  padding-top: clamp(2rem, 8vh, 5rem);
+}
+
+.home nav {
+  margin-top: 2.5rem;
+}
+
 h1 {
   margin: 0 0 1.5rem;
   font-size: 1.75rem;
