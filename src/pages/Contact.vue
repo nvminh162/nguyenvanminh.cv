@@ -12,7 +12,6 @@
     <nav aria-label="Profiles">
       <a href="https://www.linkedin.com/in/nvminh162">LinkedIn</a>
       <a href="https://github.com/nvminh162">GitHub</a>
-      <a href="https://leetcode.com/nvminh162">LeetCode</a>
     </nav>
   </section>
 
