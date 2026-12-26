@@ -1,3 +1,5 @@
+import HomeSpaceDetails from './pages/HomeSpaceDetails.vue'
+
 export const projects = [
   {
     name: 'HomeSpace',
@@ -6,11 +8,7 @@ export const projects = [
     repo: 'https://github.com/orgs/homespace-platform/repositories',
     website: 'https://www.homespace.id.vn/',
     paper: 'https://ssrc.fit.iuh.edu.vn/conf/article/view/556',
-    paragraphs: [
-      'I led the technical work on HomeSpace, a rental platform for tenants and landlords. I built the web, mobile and admin apps, along with Spring Boot APIs that handle deposits, lease signing, amendments and monthly bills.',
-      'I built a FastAPI assistant that turns a renter’s request into search filters and uses pgvector to find sources for its answers. I also trained a random forest model to estimate rent per square metre from a property’s location, size, type and furnishings.',
-      'For electronic leases, I integrated identity checks and SmartCA signatures. I wrote a Solidity contract on Ethereum’s Sepolia test network that links each lease to its deposit agreement and amendments. Anyone with a signed PDF can verify its hash without publishing the document on the blockchain.',
-    ],
+    details: HomeSpaceDetails,
   },
   {
     name: 'Portfolio',
