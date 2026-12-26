@@ -19,6 +19,17 @@ import SiteNav from '../SiteNav.vue'
   </p>
 
   <section>
+    <h2>Fun Fact</h2>
+    <p>
+      If I’m not coding, I’m probably daydreaming about new projects or figuring out why the last
+      one didn't go as planned. The path to perfection is paved with failed deploys and successful
+      recovery. Also, I believe every great project starts with a bit of chaos—and a lot of caffeine.
+      Let’s embrace the madness and create something amazing!
+    </p>
+    <p>Always open to collaborating on exciting projects and contributing to open-source!</p>
+  </section>
+
+  <section>
     <header>
       <h2>Projects</h2>
       <a href="https://nvminh162.id.vn/#projects">All projects</a>
@@ -60,17 +71,6 @@ import SiteNav from '../SiteNav.vue'
   <section>
     <h2>More</h2>
     <SiteNav />
-  </section>
-
-  <section>
-    <h2>Fun fact</h2>
-    <p>
-      If I’m not coding, I’m probably daydreaming about new projects or figuring out why the last
-      one didn't go as planned. The path to perfection is paved with failed deploys and successful
-      recovery. Also, I believe every great project starts with a bit of chaos—and a lot of caffeine.
-      Let’s embrace the madness and create something amazing!
-    </p>
-    <p>Always open to collaborating on exciting projects and contributing to open-source!</p>
   </section>
 </template>
 

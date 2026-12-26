@@ -40,13 +40,7 @@ body:has(.home) {
 }
 
 #app:has(.home) {
-  padding-block: 6rem;
-}
-
-.home + footer {
-  margin-top: 6rem;
-  padding-top: 1.5rem;
-  text-align: left;
+  padding-top: 6rem;
 }
 
 @media (width < 40rem) {
@@ -56,10 +50,6 @@ body:has(.home) {
 
   #app:has(.home) {
     padding-top: 3rem;
-  }
-
-  .home + footer {
-    margin-top: 4rem;
   }
 }
 
