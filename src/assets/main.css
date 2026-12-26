@@ -1,13 +1,20 @@
 :root {
+  color-scheme: light dark;
   font-size: clamp(100%, 2.5vw, 125%);
+}
+
+@media print {
+  :root {
+    color-scheme: only light;
+  }
 }
 
 body {
   max-width: 36rem;
   margin: 0 auto;
   padding-inline: 1.25rem;
-  background: #fcfcfc;
-  color: #171717;
+  background: light-dark(#fcfcfc, #0e0e0e);
+  color: light-dark(#171717, #e8e8e8);
   font: 1.0625rem/1.7 'Geist Variable', Arial, sans-serif;
   text-wrap: pretty;
 }
@@ -38,7 +45,7 @@ p {
 
 a {
   color: inherit;
-  text-decoration-color: #898989;
+  text-decoration-color: light-dark(#898989, #636363);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25rem;
 }
@@ -77,7 +84,7 @@ header {
 }
 
 header a {
-  color: #525252;
+  color: light-dark(#525252, #ababab);
   font-size: 0.875rem;
 }
 
@@ -109,10 +116,10 @@ nav {
 
 footer {
   margin-top: 2.5rem;
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid light-dark(#e5e5e5, #282828);
   padding-top: 1rem;
   text-align: center;
-  color: #717171;
+  color: light-dark(#717171, #898989);
   font-size: 0.875rem;
   line-height: 1.2;
 }

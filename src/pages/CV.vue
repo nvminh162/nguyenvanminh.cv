@@ -78,9 +78,9 @@ onUnmounted(() => observer.disconnect())
 <style scoped>
 .toolbar,
 .viewer {
-  border: 1px solid #dce1e8;
+  border: 1px solid light-dark(#dce1e8, #333);
   border-radius: 0.6rem;
-  background: white;
+  background: light-dark(white, #171717);
   box-shadow: 0 2px 4px #0f172a0d;
 }
 
@@ -91,7 +91,7 @@ onUnmounted(() => observer.disconnect())
   gap: 0.4rem;
   padding: 0.65rem;
   margin-bottom: 0.85rem;
-  color: #526178;
+  color: light-dark(#526178, #ababab);
   font-size: 0.8rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -117,14 +117,14 @@ button,
 
 button {
   width: 2.2rem;
-  border: 1px solid #dce1e8;
-  color: #172033;
-  background: white;
+  border: 1px solid light-dark(#dce1e8, #404040);
+  color: light-dark(#172033, #e8e8e8);
+  background: light-dark(white, #222);
   cursor: pointer;
 }
 
 button:hover:enabled {
-  background: #f1f5f9;
+  background: light-dark(#f1f5f9, #333);
 }
 
 button:disabled {
@@ -136,8 +136,8 @@ button:disabled {
   gap: 0.4rem;
   padding: 0 0.8rem;
   margin-left: 0.4rem;
-  background: #0f172a;
-  color: white;
+  background: light-dark(#0f172a, #e8e8e8);
+  color: light-dark(white, #171717);
   text-decoration: none;
 }
 
@@ -160,6 +160,7 @@ svg {
 }
 
 .vue-pdf-embed {
+  color-scheme: only light;
   display: grid;
   width: max-content;
   margin: auto;
