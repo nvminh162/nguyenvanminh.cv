@@ -31,30 +31,36 @@ main {
   flex-grow: 1;
 }
 
+:root:has(.home) {
+  font-size: 100%;
+}
+
 body:has(.home) {
-  max-width: 59em;
-  font-size: medium;
-  line-height: 1.5;
+  padding-inline: 1.5rem;
 }
 
-.home :is(h1, h2) {
-  margin-bottom: 1rem;
-  padding-bottom: 0.3em;
-  border-bottom: 1px solid light-dark(#dce1e8, #333);
-  font-size: 1.5em;
-  line-height: 1.25;
+#app:has(.home) {
+  padding-block: 6rem;
 }
 
-.home h2 {
-  margin-top: 1.5em;
+.home + footer {
+  margin-top: 6rem;
+  padding-top: 1.5rem;
+  text-align: left;
 }
 
-.home p {
-  margin-bottom: 1em;
-}
+@media (width < 40rem) {
+  .home {
+    font-size: 1rem;
+  }
 
-.home nav {
-  margin-top: 2.5rem;
+  #app:has(.home) {
+    padding-top: 3rem;
+  }
+
+  .home + footer {
+    margin-top: 4rem;
+  }
 }
 
 h1 {

@@ -22,7 +22,6 @@ watchEffect(() => {
       {{ isHome ? author : route.name ?? 'Page not found' }}
     </h1>
     <RouterView />
-    <SiteNav v-if="isHome" />
   </main>
   <footer>© {{ new Date().getFullYear() }} {{ author }}</footer>
 </template>
