@@ -6,8 +6,6 @@ export const projects = [
     summary: 'AI and Blockchain-Integrated Property Rental Platform',
     platform: 'Web · Mobile · Backend',
     repo: 'https://github.com/orgs/homespace-platform/repositories',
-    website: 'https://www.homespace.id.vn/',
-    paper: 'https://ssrc.fit.iuh.edu.vn/conf/article/view/556',
     details: HomeSpaceDetails,
   },
   {
@@ -15,7 +13,6 @@ export const projects = [
     summary: 'Interactive Developer Portfolio',
     platform: 'Web',
     repo: 'https://github.com/nvminh162/nguyenvanminh-portfolio-web',
-    website: 'https://nvminh162.id.vn/',
     paragraphs: [
       'I built my portfolio with Next.js and TypeScript. Visitors can browse projects, open their repositories and read my CV in an embedded PDF viewer.',
       'I used GSAP ScrollTrigger to turn vertical scrolling into a horizontal gallery. The animation uses the width of the project cards to decide how far to move. On desktop, holding the right mouse button opens a reaction menu. Dragging to an emoji and releasing sends it across the screen.',
